@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 鲈鱼钓典</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fa-solid fa-fish-fins"></i>
+                <span>鲈鱼钓典</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="biology.html">鲈鱼生物学</a></li>
+                <li><a href="techniques.html">钓鱼技巧</a></li>
+                <li><a href="gear.html">装备推荐</a></li>
+                <li><a href="faq.html">常见问题</a></li>
+                <li><a href="contact.html" class="active">联系我们</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header contact-header">
+        <div class="header-background">
+            <div class="topographic-lines"></div>
+        </div>
+        <div class="header-content">
+            <span class="page-badge">联系</span>
+            <h1>联系我们</h1>
+            <p>有问题或建议？我们很乐意听到你的声音</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <div class="form-header">
+                        <h2>发送消息</h2>
+                        <p>填写下面的表单，我们会尽快回复你</p>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fa-solid fa-user"></i>
+                                姓名
+                            </label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="请输入你的姓名"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fa-solid fa-envelope"></i>
+                                电子邮箱
+                            </label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="your.email@example.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="fa-solid fa-tag"></i>
+                                主题
+                            </label>
+                            <select id="subject" name="subject" required>
+                                <option value="">请选择主题</option>
+                                <option value="question">技术问题</option>
+                                <option value="suggestion">网站建议</option>
+                                <option value="content">内容相关</option>
+                                <option value="collaboration">合作咨询</option>
+                                <option value="other">其他</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fa-solid fa-message"></i>
+                                消息内容
+                            </label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="6"
+                                placeholder="请详细描述你的问题或建议..."
+                                required
+                            ></textarea>
+                            <span class="char-count"><span id="charCount">0</span>/500</span>
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="submit-button">
+                                <span>发送消息</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3>消息已发送！</h3>
+                        <p>感谢你的联系。我们会尽快回复你的消息。</p>
+                        <button class="reset-button" id="resetForm">
+                            <span>发送另一条消息</span>
+                            <i class="fa-solid fa-rotate-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-header">
+                            <h3>其他联系方式</h3>
+                            <p>选择你最方便的方式联系我们</p>
+                        </div>
+
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i class="fa-brands fa-github"></i>
+                                </div>
+                                <div class="method-content">
+                                    <h4>GitHub</h4>
+                                    <p>查看我们的代码仓库和项目更新</p>
+                                    <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                                        <span>访问 GitHub</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="method-content">
+                                    <h4>电子邮件</h4>
+                                    <p>我们会在24-48小时内回复</p>
+                                    <a href="mailto:contact@bassfishing.example.com">
+                                        <span>contact@bassfishing.example.com</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i class="fa-solid fa-comments"></i>
+                                </div>
+                                <div class="method-content">
+                                    <h4>社区论坛</h4>
+                                    <p>与其他钓鱼爱好者交流</p>
+                                    <a href="#">
+                                        <span>加入讨论</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="quick-links-card">
+                        <h3>快速链接</h3>
+                        <ul class="quick-links">
+                            <li>
+                                <a href="faq.html">
+                                    <i class="fa-solid fa-circle-question"></i>
+                                    <span>常见问题</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="biology.html">
+                                    <i class="fa-solid fa-dna"></i>
+                                    <span>鲈鱼生物学</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="techniques.html">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                    <span>钓鱼技巧</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="gear.html">
+                                    <i class="fa-solid fa-toolbox"></i>
+                                    <span>装备推荐</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Site Info -->
+                    <div class="site-info-card">
+                        <h3>网站信息</h3>
+                        <div class="info-item">
+                            <i class="fa-solid fa-calendar"></i>
+                            <span>最后更新: 2025年1月</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-code"></i>
+                            <span>版本: 1.0.0</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-heart"></i>
+                            <span>用钓鱼的热情制作</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fa-solid fa-fish-fins"></i>
+                        <span>鲈鱼钓典</span>
+                    </div>
+                    <p>探索鲈鱼钓鱼的科学原理与艺术</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>知识模块</h4>
+                        <ul>
+                            <li><a href="biology.html">鲈鱼生物学</a></li>
+                            <li><a href="techniques.html">钓鱼技巧</a></li>
+                            <li><a href="gear.html">装备推荐</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>更多资源</h4>
+                        <ul>
+                            <li><a href="faq.html">常见问题</a></li>
+                            <li><a href="contact.html">联系我们</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 鲈鱼钓典. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

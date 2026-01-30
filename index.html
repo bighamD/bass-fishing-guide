@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鲈鱼钓鱼知识理论指南</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fa-solid fa-fish-fins"></i>
+                <span>鲈鱼钓典</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="biology.html">鲈鱼生物学</a></li>
+                <li><a href="techniques.html">钓鱼技巧</a></li>
+                <li><a href="gear.html">装备推荐</a></li>
+                <li><a href="faq.html">常见问题</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="topographic-lines"></div>
+            <div class="water-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-compass"></i>
+                探索 · 学习 · 掌握
+            </div>
+            <h1 class="hero-title">
+                <span class="line-1">鲈鱼钓鱼</span>
+                <span class="line-2">知识理论指南</span>
+            </h1>
+            <p class="hero-subtitle">探索鲈鱼钓鱼的科学原理、技巧和生态知识</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">理论知识点</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">科学依据</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">钓鱼乐趣</span>
+                </div>
+            </div>
+            <a href="#features" class="hero-cta">
+                <span>开始探索</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+        <div class="compass-decoration">
+            <svg viewBox="0 0 100 100" class="compass">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="0.3"/>
+                <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" stroke-width="0.3"/>
+                <line x1="50" y1="5" x2="50" y2="15" stroke="currentColor" stroke-width="1"/>
+                <line x1="50" y1="85" x2="50" y2="95" stroke="currentColor" stroke-width="0.5"/>
+                <line x1="5" y1="50" x2="15" y2="50" stroke="currentColor" stroke-width="0.5"/>
+                <line x1="85" y1="50" x2="95" y2="50" stroke="currentColor" stroke-width="0.5"/>
+                <polygon points="50,15 47,35 50,30 53,35" fill="currentColor"/>
+                <polygon points="50,85 47,65 50,70 53,65" fill="currentColor" opacity="0.5"/>
+                <text x="50" y="8" text-anchor="middle" font-size="6" fill="currentColor">N</text>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">核心知识模块</h2>
+                <p class="section-subtitle">从基础理论到高级技巧的完整知识体系</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-dna"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>鲈鱼生物学</h3>
+                        <p>深入了解鲈鱼的种类、栖息环境、生命周期和行为习性。掌握季节性迁徙模式和水温对鲈鱼活动的影响规律。</p>
+                        <a href="biology.html" class="card-link">
+                            <span>探索详情</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-decoration">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                            <circle cx="80" cy="80" r="25" fill="none" stroke="currentColor" stroke-width="0.3" opacity="0.15"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>钓鱼技巧</h3>
+                        <p>学习路亚钓、飞钓等方法的科学原理。掌握饵料选择、抛投技巧和水流动力学的理论基础，提升钓鱼成功率。</p>
+                        <a href="techniques.html" class="card-link">
+                            <span>探索详情</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-decoration">
+                        <svg viewBox="0 0 100 100">
+                            <path d="M10,50 Q30,30 50,50 T90,50" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                            <path d="M10,70 Q30,50 50,70 T90,70" fill="none" stroke="currentColor" stroke-width="0.3" opacity="0.15"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-toolbox"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>装备推荐</h3>
+                        <p>了解钓竿、鱼线、鱼饵等装备的理论作用和科学选择。比较不同品牌和类型，找到最适合你的钓鱼装备组合。</p>
+                        <a href="gear.html" class="card-link">
+                            <span>探索详情</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-decoration">
+                        <svg viewBox="0 0 100 100">
+                            <rect x="15" y="15" width="20" height="20" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                            <rect x="65" y="65" width="20" height="20" fill="none" stroke="currentColor" stroke-width="0.3" opacity="0.15"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-circle-question"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>常见问题</h3>
+                        <p>鲈鱼在什么季节最活跃？如何处理钓鱼中的意外情况？这里有针对初学者和进阶者的详细解答和实用建议。</p>
+                        <a href="faq.html" class="card-link">
+                            <span>探索详情</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-decoration">
+                        <svg viewBox="0 0 100 100">
+                            <polygon points="50,10 90,90 10,90" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>生态保护</h3>
+                        <p>学习可持续钓鱼原则，了解鲈鱼生态系统的重要性。掌握正确的捕获和释放技巧，保护水域环境。</p>
+                        <a href="techniques.html#conservation" class="card-link">
+                            <span>探索详情</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-decoration">
+                        <svg viewBox="0 0 100 100">
+                            <ellipse cx="50" cy="50" rx="40" ry="20" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                            <ellipse cx="50" cy="50" rx="20" ry="40" fill="none" stroke="currentColor" stroke-width="0.3" opacity="0.15"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="feature-card highlight" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>从零到精通</h3>
+                        <p>无论是钓鱼新手还是经验丰富的垂钓者，这里都有适合你的知识体系。系统化学习，科学化实践。</p>
+                        <a href="biology.html" class="card-link">
+                            <span>开始学习</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-decoration">
+                        <svg viewBox="0 0 100 100">
+                            <path d="M50,10 L60,40 L90,40 L65,60 L75,90 L50,70 L25,90 L35,60 L10,40 L40,40 Z" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Intro Section -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-text" data-aos="fade-right">
+                    <span class="intro-label">关于本指南</span>
+                    <h2>科学钓鱼，<br>知其然更知其所以然</h2>
+                    <p>钓鱼不仅是一项运动，更是一门科学。本指南将帮助你理解鲈鱼行为背后的生态学原理，掌握基于科学的钓鱼技巧，让你在享受垂钓乐趣的同时，成为更优秀的钓鱼者。</p>
+                    <ul class="intro-list">
+                        <li><i class="fa-solid fa-check"></i> 基于科学研究的行为分析</li>
+                        <li><i class="fa-solid fa-check"></i> 经验验证的实用技巧</li>
+                        <li><i class="fa-solid fa-check"></i> 生态友好的钓鱼理念</li>
+                    </ul>
+                </div>
+                <div class="intro-visual" data-aos="fade-left">
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <i class="fa-solid fa-fish"></i>
+                            <h3>鲈鱼小知识</h3>
+                        </div>
+                        <div class="info-card-body">
+                            <div class="fact-item">
+                                <span class="fact-label">学名</span>
+                                <span class="fact-value">Micropterus salmoides</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-label">平均寿命</span>
+                                <span class="fact-value">10-16 年</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-label">最大体重</span>
+                                <span class="fact-value">可达 10 kg</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-label">最适水温</span>
+                                <span class="fact-value">20-28°C</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-label">活动深度</span>
+                                <span class="fact-value">1-10 米</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fa-solid fa-fish-fins"></i>
+                        <span>鲈鱼钓典</span>
+                    </div>
+                    <p>探索鲈鱼钓鱼的科学原理与艺术</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>知识模块</h4>
+                        <ul>
+                            <li><a href="biology.html">鲈鱼生物学</a></li>
+                            <li><a href="techniques.html">钓鱼技巧</a></li>
+                            <li><a href="gear.html">装备推荐</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>更多资源</h4>
+                        <ul>
+                            <li><a href="faq.html">常见问题</a></li>
+                            <li><a href="contact.html">联系我们</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com" aria-label="GitHub" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 鲈鱼钓典. 保留所有权利.</p>
+                <p>最后更新: 2025年1月</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
